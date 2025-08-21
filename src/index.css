@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: 220 90% 50%;
+  --accent: 170 70% 45%;
+  --bg: 215 25% 98%;
+  --surface: 0 0% 100%;
+  --text: 220 15% 15%;
+  --muted: 220 15% 55%;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-bg text-text;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-6xl px-6 mx-auto;
+  }
+  
+  .display {
+    @apply text-5xl font-bold;
+  }
+  
+  .heading {
+    @apply text-2xl font-semibold;
+  }
+  
+  .body {
+    @apply text-base leading-7;
+  }
+}
